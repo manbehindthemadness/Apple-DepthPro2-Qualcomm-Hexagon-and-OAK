@@ -1,0 +1,15 @@
+{
+  "resolution": [
+    640,
+    400
+  ],
+  "window": 1,
+  "device": "OAK 4 D Pro (Hexagon V73 HTP)",
+  "precision": "FP16 compute, FP32 input and output",
+  "warmup_frames": 5,
+  "timed_frames": 55,
+  "mean_ms": 91.34979999999997,
+  "median_ms": 91.332,
+  "p95_ms": 91.77470000000001,
+  "inference_fps": 10.94693146564087
+}

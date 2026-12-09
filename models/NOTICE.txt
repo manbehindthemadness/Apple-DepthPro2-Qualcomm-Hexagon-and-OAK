@@ -1,0 +1,18 @@
+These Qualcomm Hexagon HTP DLCs are model derivatives of Apple Depth Pro 2-S.
+
+Apple Machine Learning Research Model is licensed under the Apple Machine Learning Research Model License Agreement.
+
+The included licenses/LICENSE_MODEL limits use and redistribution to Research Purposes as defined in that agreement. Provide the agreement and required attribution to recipients and identify changes to the model derivatives you redistribute.
+
+This independent research port uses Apple's original trained Depth Pro 2-S checkpoint. It exports Apple's causal step with a one-frame window, fixes the input to 320×200 or 640×400, and omits the focal-length estimator. Apple's FP16 export helpers fit the residual and attention ranges using the upstream example image and a seeded random frame. At both published sizes the residual divisor is 1 and the first attention block uses a logit divisor of 2048. The static graph is exported to ONNX opset 17, converted to a Qualcomm SNPE DLC, and prepared offline for FP16 compute on Hexagon V73 HTP. The DLC input and output tensors use FP32. The original checkpoint was used without retraining.
+
+Upstream software
+https://github.com/apple-aiml-research/ml-depth-pro-2/tree/aa389cbb0b74341664ed663a0966c859905cd6c0
+
+Upstream checkpoint
+https://huggingface.co/apple/DepthPro2-S/tree/903a1c1ade918831d138adcc4aedbcc8f4da0078
+
+Peiyun Hu et al. Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth (2026).
+https://arxiv.org/abs/2611.26603
+
+See licenses/LICENSE and licenses/ACKNOWLEDGEMENTS for Apple's software terms and the upstream third-party notices, including timm and DINOv3. The Apple citation file is included as CITATION.cff.
