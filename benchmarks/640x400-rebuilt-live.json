@@ -1,0 +1,12 @@
+{
+  "width": 640,
+  "height": 400,
+  "window": 1,
+  "precision": "FP16 HTP",
+  "camera_fps": 15,
+  "timed_intervals": 40,
+  "invalid_frames_skipped": 0,
+  "live_fps": 9.000232815096702,
+  "median_frame_interval_ms": 111.09813400003077,
+  "p95_frame_interval_ms": 113.34160534975125
+}
